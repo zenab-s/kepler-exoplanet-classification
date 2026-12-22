@@ -49,4 +49,7 @@ Gradient boosting was the final model. It rated 850 of the 2,248 candidates as l
 
 ## Team
 
-Areen Khawar, Ayesha Saria, Tehreem Ahmad, Zainab Shaikh
+- [Areen Khawar](https://github.com/areenkhawar-spec)
+- Ayesha Saria
+- [Tehreem Ahmad](https://github.com/Tehreem-Ahmed)
+- [Zainab Shaikh](https://github.com/zenab-s)
